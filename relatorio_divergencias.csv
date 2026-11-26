@@ -1,0 +1,36 @@
+﻿id_pedido,tipo_divergencia,campo,valor_origem,valor_destino,observacao
+10028,AUSENTE_NO_DESTINO,pedido,PAGO | 2496.64 | cliente 542,,Pedido ativo na origem que não chegou à tabela analítica.
+10080,AUSENTE_NO_DESTINO,pedido,PAGO | 2047.36 | cliente 552,,Pedido ativo na origem que não chegou à tabela analítica.
+10099,AUSENTE_NO_DESTINO,pedido,ENTREGUE | 190.47 | cliente 557,,Pedido ativo na origem que não chegou à tabela analítica.
+10116,AUSENTE_NO_DESTINO,pedido,PAGO | 5031.75 | cliente 514,,Pedido ativo na origem que não chegou à tabela analítica.
+10135,AUSENTE_NO_DESTINO,pedido,ENVIADO | 1407.42 | cliente 546,,Pedido ativo na origem que não chegou à tabela analítica.
+10010,EXCLUIDO_NA_ORIGEM_PRESENTE_NO_DESTINO,pedido,EXCLUIDO em 2026-06-03 05:42:00 UTC,CANCELADO | 3676.05 | cliente 558,Exclusão (D) não foi propagada para a tabela analítica.
+10024,EXCLUIDO_NA_ORIGEM_PRESENTE_NO_DESTINO,pedido,EXCLUIDO em 2026-07-12 20:49:00 UTC,PAGO | 4785.77 | cliente 561,Exclusão (D) não foi propagada para a tabela analítica.
+10026,EXCLUIDO_NA_ORIGEM_PRESENTE_NO_DESTINO,pedido,EXCLUIDO em 2026-05-20 09:09:00 UTC,ENVIADO | 1402.95 | cliente 528,Exclusão (D) não foi propagada para a tabela analítica.
+10038,EXCLUIDO_NA_ORIGEM_PRESENTE_NO_DESTINO,pedido,EXCLUIDO em 2026-07-03 00:11:00 UTC,ENTREGUE | 2243.24 | cliente 544,Exclusão (D) não foi propagada para a tabela analítica.
+10056,EXCLUIDO_NA_ORIGEM_PRESENTE_NO_DESTINO,pedido,EXCLUIDO em 2026-06-13 11:23:00 UTC,CANCELADO | 4162.75 | cliente 563,Exclusão (D) não foi propagada para a tabela analítica.
+10022,DESTINO_DESATUALIZADO,status,CANCELADO,ENVIADO,O destino reflete o evento de 2026-06-24 22:47:00 UTC; o último evento é de 2026-06-30 02:47:00 UTC.
+10050,DESTINO_DESATUALIZADO,status,PAGO,CANCELADO,O destino reflete o evento de 2026-05-25 00:09:00 UTC; o último evento é de 2026-05-30 11:09:00 UTC.
+10050,DESTINO_DESATUALIZADO,valor_total,3674.19,3563.92,O destino reflete o evento de 2026-05-25 00:09:00 UTC; o último evento é de 2026-05-30 11:09:00 UTC.
+10075,DESTINO_DESATUALIZADO,valor_total,3724.27,3896.37,O destino reflete o evento de 2026-05-29 18:56:00 UTC; o último evento é de 2026-06-05 08:56:00 UTC.
+10084,DESTINO_DESATUALIZADO,valor_total,761.05,815.50,O destino reflete o evento de 2026-06-10 23:37:00 UTC; o último evento é de 2026-06-15 19:37:00 UTC.
+10093,DESTINO_DESATUALIZADO,status,ENTREGUE,PAGO,O destino reflete o evento de 2026-07-06 02:53:00 UTC; o último evento é de 2026-07-10 11:53:00 UTC.
+10107,DESTINO_DESATUALIZADO,status,CANCELADO,ENVIADO,O destino reflete o evento de 2026-06-06 20:31:00 UTC; o último evento é de 2026-06-09 02:31:00 UTC.
+10064,VALOR_NULO_GRAVADO_COMO_ZERO,valor_total,1195.80,0.00,"O último evento veio sem valor (só mudou o status); o destino gravou 0,00 em vez de manter o valor anterior."
+10098,VALOR_NULO_GRAVADO_COMO_ZERO,valor_total,2033.93,0.00,"O último evento veio sem valor (só mudou o status); o destino gravou 0,00 em vez de manter o valor anterior."
+10119,VALOR_NULO_GRAVADO_COMO_ZERO,valor_total,2606.28,0.00,"O último evento veio sem valor (só mudou o status); o destino gravou 0,00 em vez de manter o valor anterior."
+10020,VALOR_DIVERGENTE,valor_total,2448.01,2447.98,Diferença de -0.03; não corresponde a nenhum evento do log.
+10001,CLIENTE_DIVERGENTE,id_cliente,542,565,O cliente nunca teve esse id no log deste pedido.
+10003,CLIENTE_DIVERGENTE,id_cliente,528,551,O cliente nunca teve esse id no log deste pedido.
+10140,CLIENTE_DIVERGENTE,id_cliente,510,533,O cliente nunca teve esse id no log deste pedido.
+10002,DUPLICADO_NO_DESTINO,id_pedido,1 linha,2 linhas: NOVO | 1912.59 | cliente 569 || NOVO | 1912.59 | cliente 569,O mesmo pedido aparece mais de uma vez: contagens e somas do relatório podem dobrar.
+10032,DUPLICADO_NO_DESTINO,id_pedido,1 linha,2 linhas: NOVO | 5049.10 | cliente 563 || CANCELADO | 5049.10 | cliente 563,O mesmo pedido aparece mais de uma vez: contagens e somas do relatório podem dobrar.
+10079,DUPLICADO_NO_DESTINO,id_pedido,1 linha,2 linhas: NOVO | 516.00 | cliente 540 || ENVIADO | 516.00 | cliente 540,O mesmo pedido aparece mais de uma vez: contagens e somas do relatório podem dobrar.
+10127,DUPLICADO_NO_DESTINO,id_pedido,1 linha,2 linhas: ENVIADO | 4688.94 | cliente 535 || NOVO | 4688.94 | cliente 535,O mesmo pedido aparece mais de uma vez: contagens e somas do relatório podem dobrar.
+10023,DATA_ATUALIZACAO_DIVERGENTE,atualizado_em,2026-05-25 11:30:00 UTC,2026-05-19 02:30:00,"Dados corretos, mas o destino guarda a data de um evento anterior com os mesmos valores."
+10053,DATA_ATUALIZACAO_DIVERGENTE,atualizado_em,2026-06-28 14:52:00 UTC,2026-07-10 14:52:00,"Dados corretos, mas a data do destino não corresponde a nenhum evento do log."
+10060,DATA_ATUALIZACAO_DIVERGENTE,atualizado_em,2026-06-13 16:58:00 UTC,2026-07-20 16:58:00,"Dados corretos, mas a data do destino não corresponde a nenhum evento do log."
+10129,DATA_ATUALIZACAO_DIVERGENTE,atualizado_em,2026-07-01 00:27:00 UTC,2026-07-21 00:27:00,"Dados corretos, mas a data do destino não corresponde a nenhum evento do log."
+10054,INCONCLUSIVO_EMPATE_NA_ORIGEM,status/valor_total,PAGO | 4096.05 | cliente 527 || ENVIADO | 3792.64 | cliente 527,PAGO | 4096.05 | cliente 527,Dois eventos diferentes no mesmo instante. O destino bate com um dos candidatos: não afirmamos que está errado.
+10105,INCONCLUSIVO_EMPATE_NA_ORIGEM,status/valor_total,ENVIADO | 6615.23 | cliente 514 || PAGO | 6125.21 | cliente 514,ENVIADO | 6615.23 | cliente 514,Dois eventos diferentes no mesmo instante. O destino bate com um dos candidatos: não afirmamos que está errado.
+10149,INCONCLUSIVO_EMPATE_NA_ORIGEM,status/valor_total,PAGO | 3378.80 | cliente 506 || CANCELADO | 3649.10 | cliente 506,CANCELADO | 3649.10 | cliente 506,Dois eventos diferentes no mesmo instante. O destino bate com um dos candidatos: não afirmamos que está errado.
